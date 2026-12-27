@@ -18,13 +18,8 @@ I’m exploring AI and automation, and I post about cubing, code and AI tools.
 ## Things I’ve built
 
 <p align="center">
-<a href="https://khabir.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/khabir-dark.svg"><img src="cards/khabir-light.svg" width="334" alt="Khabir, AI workspace and agent for coding, documents and research. khabir.dev"></picture></a>
-<a href="https://syntaxable.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/syntaxable-dark.svg"><img src="cards/syntaxable-light.svg" width="334" alt="Syntaxable, Collaborative code editor and practice platform. syntaxable.org"></picture></a>
-<br>
-<a href="https://slicy.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/slicy-dark.svg"><img src="cards/slicy-light.svg" width="165" alt="Slicy"></picture></a>
-<a href="https://cubezila.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/cubezila-dark.svg"><img src="cards/cubezila-light.svg" width="165" alt="CubeZila"></picture></a>
-<a href="https://cramsnap.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/cramsnap-dark.svg"><img src="cards/cramsnap-light.svg" width="165" alt="CramSnap"></picture></a>
-<a href="https://conslide.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/conslide-dark.svg"><img src="cards/conslide-light.svg" width="165" alt="Conslide"></picture></a>
+<a href="https://khabir.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/khabir-dark.svg"><img src="cards/khabir-light.svg" width="310" alt="Khabir, ai workspace and agent, khabir.dev"></picture></a>
+<a href="https://syntaxable.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/syntaxable-dark.svg"><img src="cards/syntaxable-light.svg" width="310" alt="Syntaxable, collaborative code editor, syntaxable.org"></picture></a>
 </p>
 
 ## What I work with
