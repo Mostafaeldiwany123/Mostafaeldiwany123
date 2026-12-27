@@ -17,50 +17,15 @@ I’m exploring AI and automation, and I post about cubing, code and AI tools.
 
 ## Things I’ve built
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://syntaxable.org"><b>Syntaxable</b></a></h3>
-<p>A collaborative coding platform for beginners, with a realtime editor, practice problems and an AI assistant.</p>
-<p><sub>React, TypeScript, Supabase</sub></p>
-<p><a href="https://syntaxable.org">Live</a> | <a href="https://github.com/Mostafaeldiwany123/syntaxable">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://slicy.dev"><b>Slicy</b></a></h3>
-<p>An AI website builder that turns a text prompt into a working site.</p>
-<p><sub>AI, JavaScript</sub></p>
-<p><a href="https://slicy.dev">Live</a> | <a href="https://github.com/Mostafaeldiwany123/slicy.dev">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://cubezila.vercel.app/"><b>CubeZila</b></a></h3>
-<p>A speedcubing trainer with a timer, scrambles, algorithm library and solve analytics.</p>
-<p><sub>JavaScript, Firebase, PWA</sub></p>
-<p><a href="https://cubezila.vercel.app/">Live</a> | <a href="https://github.com/Mostafaeldiwany123/cubezila">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://cramsnap.vercel.app/"><b>CramSnap</b></a></h3>
-<p>Keeps lecture photos out of your gallery and sorted into study notes, with PDF export.</p>
-<p><sub>React Native, Expo, Supabase</sub></p>
-<p><a href="https://cramsnap.vercel.app/">Live</a> | <a href="https://github.com/Mostafaeldiwany123/crampsnap">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://conslide.netlify.app/"><b>Conslide</b></a></h3>
-<p>A PowerPoint add-in that helps consultants align, size and lay out slides faster.</p>
-<p><sub>TypeScript, Office add-in</sub></p>
-<p><a href="https://conslide.netlify.app/">Live</a> | <a href="https://github.com/Mostafaeldiwany123/conslide">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Mostafaeldiwany123/Masrlink"><b>Masrlink</b></a></h3>
-<p>A link-in-bio page made for Egyptians.</p>
-<p><sub>TypeScript</sub></p>
-<p><a href="https://github.com/Mostafaeldiwany123/Masrlink">Code</a></p>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://khabir.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/khabir-dark.svg"><img src="cards/khabir-light.svg" width="334" alt="Khabir, AI workspace and agent for coding, documents and research. khabir.dev"></picture></a>
+<a href="https://syntaxable.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/syntaxable-dark.svg"><img src="cards/syntaxable-light.svg" width="334" alt="Syntaxable, Collaborative code editor and practice platform. syntaxable.org"></picture></a>
+<br>
+<a href="https://slicy.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/slicy-dark.svg"><img src="cards/slicy-light.svg" width="165" alt="Slicy"></picture></a>
+<a href="https://cubezila.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/cubezila-dark.svg"><img src="cards/cubezila-light.svg" width="165" alt="CubeZila"></picture></a>
+<a href="https://cramsnap.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/cramsnap-dark.svg"><img src="cards/cramsnap-light.svg" width="165" alt="CramSnap"></picture></a>
+<a href="https://conslide.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/conslide-dark.svg"><img src="cards/conslide-light.svg" width="165" alt="Conslide"></picture></a>
+</p>
 
 ## What I work with
 
@@ -84,8 +49,9 @@ I’m exploring AI and automation, and I post about cubing, code and AI tools.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mostafaeldiwany123/Mostafaeldiwany123/output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/Mostafaeldiwany123/Mostafaeldiwany123/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
 </picture>
 
 </div>
